@@ -1,3 +1,4 @@
+# Hey Emacs, this is a -*- org -*- file ...
 #+TITLE:     Org-Beamer Reference Card
 #+AUTHOR:    Fabrice Niessen
 #+EMAIL:     fni@pirilampo.org
@@ -5,7 +6,7 @@
 #+KEYWORDS:
 #+LANGUAGE:  en
 
-#+SETUPFILE: ~/org/theme-readtheorg.setup
+#+SETUPFILE: ~/org/setup/html-theme-readtheorg.setup
 
 #+startup: beamer
 #+LATEX_CLASS_OPTIONS: [presentation,t]
@@ -16,7 +17,6 @@
 #+OPTIONS:   H:2
 
 #+BEAMER_HEADER_EXTRA: \usetheme{default}\usecolortheme{default}
-#+BEAMER_FRAME_LEVEL: 2
 #+BEAMER_HEADER_EXTRA: \logo{\includegraphics[width=2cm]{Pirilampo}}
 
 * Tasks                                                               :noexport:
@@ -461,9 +461,9 @@ x^{3^2} vs
 # char (*(*x())[])();
 # #+end_src
 #
-# #+LaTeX: \pause
+# #+LATEX: \pause
 #
-# #+LaTeX: char \fbox{\fbox{(*\fbox{\fbox{(*\fbox{x()})}[]})}()};
+# #+LATEX: char \fbox{\fbox{(*\fbox{\fbox{(*\fbox{x()})}[]})}()};
 
 ** Advanced
 
@@ -679,7 +679,7 @@ to convince yourself).
 
 ** Include a picture in your slideshow                                :noexport:
 
-#+begin_LaTeX
+#+BEGIN_EXPORT latex
 \begin{figure}
 \begin{center}
 \includegraphics[width=5cm]{~/Pictures/Dock.jpg}
@@ -687,7 +687,7 @@ to convince yourself).
 \label{fig:test_down_sampling}
 \end{center}
 \end{figure}
-#+end_LaTeX
+#+END_EXPORT
 
 ** Resize an image
 
@@ -701,11 +701,11 @@ You can *scale an image* by:
 
 - explicitly setting its =scale= factor
 
-  : #+ATTR_LaTeX: :options "scale=1.0"
+  : #+ATTR_LATEX: :options "scale=1.0"
 
 - matching a given =width= or =height= while keeping the aspect ratio
 
-  : #+ATTR_LaTeX: :options "width=0.95\\linewidth"
+  : #+ATTR_LATEX: :options "width=0.95\\linewidth"
 
   Note -- Any backslashes inside the double quotes need to escaped.
 
@@ -715,14 +715,14 @@ You can *scale an image* by:
     :BEAMER_env: ignoreheading
     :END:
 
-#+ATTR_LaTeX: width=0.95\linewidth
+#+ATTR_LATEX: width=0.95\linewidth
 [[~/Pictures/Dock.jpg]]
 
 ** How to center images horizontally?
 
 By default, images are not centered horizontally.
 
-#+ATTR_LaTeX: width=0.5\linewidth
+#+ATTR_LATEX: width=0.5\linewidth
 [[~/Pictures/Dock.jpg]]
 
 ** How to center images horizontally?
@@ -730,16 +730,16 @@ By default, images are not centered horizontally.
 - Place each graphic inside a =center= environment
 
 #+begin_src org
-,#+LaTeX: \begin{center}
-,#+ATTR_LaTeX: width=0.5\linewidth
+,#+LATEX: \begin{center}
+,#+ATTR_LATEX: width=0.5\linewidth
 [[~/Pictures/Dock.jpg]]
-,#+LaTeX: \end{center}
+,#+LATEX: \end{center}
 #+end_src
 
-#+LaTeX: \begin{center}
-#+ATTR_LaTeX: width=0.5\linewidth
+#+LATEX: \begin{center}
+#+ATTR_LATEX: width=0.5\linewidth
 [[~/Pictures/Dock.jpg]]
-#+LaTeX: \end{center}
+#+LATEX: \end{center}
 
 ** How to center images horizontally?
 
@@ -747,12 +747,12 @@ By default, images are not centered horizontally.
 
 #+begin_src org
 ,#+CAPTION: Dock
-,#+ATTR_LaTeX: width=0.5\linewidth
+,#+ATTR_LATEX: width=0.5\linewidth
 [[~/Pictures/Dock.jpg]]
 #+end_src
 
 #+CAPTION: Dock
-#+ATTR_LaTeX: width=0.5\linewidth
+#+ATTR_LATEX: width=0.5\linewidth
 [[~/Pictures/Dock.jpg]]
 
 * Symbols                                                             :noexport:
@@ -830,7 +830,7 @@ presentation:
 ** How to center image with text?                                     :noexport:
 
 This is an inline image:
-#+LaTeX: \raisebox{-\height / 2}{\includegraphics{scomp3.png}}
+#+LATEX: \raisebox{-\height / 2}{\includegraphics{scomp3.png}}
 . It should not be scaled.
 
 ** How to resize slides to A4 page?
@@ -895,7 +895,6 @@ See template in menu
 #+begin_src org
 #+LATEX_CLASS: beamer
 #+LATEX_CLASS_OPTIONS: [presentation]
-#+BEAMER_FRAME_LEVEL: 1
 
 #+BEAMER_HEADER_EXTRA: \usetheme{default}\usecolortheme{default}
 #+COLUMNS: %45ITEM %10BEAMER_env(Env) %10BEAMER_envargs(Env Args) %4BEAMER_col(Col) %8BEAMER_extra(Extra)

@@ -7,7 +7,7 @@
 #+OPTIONS:   H:2 num:nil ^:{}
 
 #+PROPERTY:  header-args :eval no
-#+SETUPFILE: ~/org/html-theme-readtheorg.setup
+#+SETUPFILE: ~/org/setup/html-theme-readtheorg.setup
 
 #+LATEX_CLASS_OPTIONS: [presentation, t]
 #+COLUMNS: %45ITEM %10BEAMER_env(Env) %10BEAMER_act(Act) %4BEAMER_col(Col) %8BEAMER_opt(Opt)
@@ -35,7 +35,7 @@
 #+BEAMER_HEADER: \usepackage{lxfonts}
 #+BEAMER_HEADER: \usefonttheme{professionalfonts}
 
-#+SETUPFILE: ~/org/latex-listings.setup
+#+SETUPFILE: ~/org/setup/latex-listings.setup
 
 #+LATEX_HEADER: \definecolor{mylinkcolor}{HTML}{006DAF}
 #+LATEX_HEADER: \hypersetup{colorlinks=true, linkcolor=mylinkcolor, urlcolor=mylinkcolor}
@@ -915,13 +915,13 @@ Insert a *default block* (syntax assumes ~H:2~).
 #+begin_src org
 ,*** A block
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 #+end_src
 
 *** A block
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 
 *** End of block                                               :B_ignoreheading:
@@ -946,7 +946,7 @@ Insert a block whose title is *highlighted*.
 :BEAMER_env: alertblock
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 #+end_src
 
@@ -955,7 +955,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_env: alertblock
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 
 ** ~exampleblock~ environment
@@ -968,7 +968,7 @@ Insert a block that is supposed to be an *example*.
 :BEAMER_env: exampleblock
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 #+end_src
 
@@ -977,7 +977,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_env: exampleblock
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 
 ** ~beamercolorbox~ environment
@@ -993,7 +993,7 @@ is defined by the heading text, for example ~title in head/foot~ or ~myblockcolo
 :BEAMER_env: beamercolorbox
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 #+end_src
 
@@ -1004,7 +1004,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_env: beamercolorbox
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 
 ** ~beamercolorbox~ environment
@@ -1018,7 +1018,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_opt: wd=6cm
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 #+end_src
 
@@ -1028,7 +1028,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_opt: wd=6cm
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 
 ** ~beamercolorbox~ environment
@@ -1042,7 +1042,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_opt: shadow=false,rounded=true
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 #+end_src
 
@@ -1052,7 +1052,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_opt: shadow=false,rounded=true
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 
 ** ~beamercolorbox~ environment
@@ -1066,7 +1066,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_opt: shadow=true,rounded=true
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 #+end_src
 
@@ -1076,7 +1076,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :BEAMER_opt: shadow=true,rounded=true
 :END:
 
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 
 ** ~structureenv~ environment
@@ -1090,7 +1090,7 @@ tempor incididunt ut labore et dolore magna aliqua.
 :END:
 
 Paragraph Heading.
-Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
 tempor incididunt ut labore et dolore magna aliqua.
 
 * Theorem & Definitions
@@ -1502,7 +1502,7 @@ Balancing text in columns.
 
 # ... a fancy verbatim block ...
 
-- Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+- Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
   tempor incididunt ut labore et dolore magna aliqua.
 
 - Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
